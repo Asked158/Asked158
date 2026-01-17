@@ -1,0 +1,25 @@
+*{margin:0;padding:0;}
+.container{width:80%;height:100vh;/*background-color:blue;*/margin:0 auto;}
+@font-face {
+    font-family: MC ;
+    src: url(C:\Users\lab\Documents\noviy-god\fonts\RobotoCondensed-Italic-VariableFont_wght.ttf);
+}
+.ng{font-family: MC;
+    font-size:36px;
+    color:red;
+    text-align:center;
+    padding-top:20px;
+    margin-bottom:24px;
+
+}
+.gallery{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.gallery_img{width: 280px;object-fit: cover;}
+@media screen and (max-width: 390px){
+.container{background-color: blueviolet;}   
+.gallery{flex-direction: column;} 
+.gallery_img{margin-bottom: 24px;}
+}
